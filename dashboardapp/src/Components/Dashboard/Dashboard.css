@@ -1,0 +1,47 @@
+.main-box {
+  /* border: 2px solid red; */
+  width: 96%;
+  margin: auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.heading-box {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.heading-box h1 {
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.heading-box input {
+  border: 2px solid black;
+  padding-left: 10px;
+}
+
+.Box_2 {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.Box-3 {
+  display: flex;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.chartBox {
+  display: grid;
+  gap: 20px; /* spacing between charts */
+  width: 100%;
+  grid-template-columns: 1fr 1fr;;
+}
+
+.chartBox > div {
+  width: 100%; /* equal width for both charts */
+  /* border: 2px solid green; */
+}
